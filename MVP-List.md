@@ -1,3 +1,5 @@
+JoinIn is AppAcademy's largest professional network. You can use JoinIn to find the right job or internship for you. Connect with other like minded professionals to learn new skills and succeed in your career.
+
 **1. User can create new account, login, and logout (2 days)**
 * Users can create new account, login, and logout
 
