@@ -1,1 +1,7 @@
 Welcome to the JoinIn wiki!
+
+# **JoinIn Design Documents**
+
+* [MVP List](https://github.com/JayceeMagpusao/JoinIn/wiki/MVP-List)
+* [Database Schema](https://github.com/JayceeMagpusao/JoinIn/wiki/Database-Schema)
+
