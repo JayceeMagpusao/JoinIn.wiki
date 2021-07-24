@@ -7,6 +7,7 @@ JoinIn is AppAcademy's largest professional network. You can use JoinIn to find 
 * Create posts
 * Edit posts
 * Comment on other posts
+* Delete posts and comments
 
 **3. Likes (2 days)**
 * "Like" posts
