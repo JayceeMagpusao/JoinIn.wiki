@@ -4,4 +4,5 @@ Welcome to the JoinIn wiki!
 
 * [MVP List](https://github.com/JayceeMagpusao/JoinIn/wiki/MVP-List)
 * [Database Schema](https://github.com/JayceeMagpusao/JoinIn/wiki/Database-Schema)
+* [Sample State](https://github.com/JayceeMagpusao/JoinIn/wiki/Sample-State)
 
