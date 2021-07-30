@@ -20,7 +20,7 @@ JoinIn is AppAcademy's largest professional network. You can use JoinIn to find 
 **5. Search (1 day)**
 * Search function to see other user's profile
 
-**6. Pushing up to Heroku
+**6. Pushing up to Heroku (1 day)**
 * Host JoinIn on Heroku
 
 **7. README (1 day)**
