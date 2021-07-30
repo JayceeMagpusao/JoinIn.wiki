@@ -8,10 +8,10 @@ JoinIn is AppAcademy's largest professional network. You can use JoinIn to find 
 * Edit posts
 * Comment on other posts
 * Delete posts and comments
-
-**3. Likes (2 days)**
 * "Like" posts
-* Share posts
+
+**3. Connections (2 days)**
+* User is able connect with other users
 
 **4. Dashboard and Profile (2 days)**
 * Public profile of their own chirps
@@ -20,5 +20,8 @@ JoinIn is AppAcademy's largest professional network. You can use JoinIn to find 
 **5. Search (1 day)**
 * Search function to see other user's profile
 
-**6. README (1 day)**
+**6. Pushing up to Heroku
+* Host JoinIn on Heroku
+
+**7. README (1 day)**
 * Finish up production README
