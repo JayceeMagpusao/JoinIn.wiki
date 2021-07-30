@@ -25,3 +25,7 @@ JoinIn is AppAcademy's largest professional network. You can use JoinIn to find 
 
 **7. README (1 day)**
 * Finish up production README
+
+**8. Company Page (2 days)**
+* Company can create their own user page
+* Login and logout 
