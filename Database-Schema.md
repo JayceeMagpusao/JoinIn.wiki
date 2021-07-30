@@ -14,7 +14,7 @@
 * index on `username`, unique: true
 * index on `session_token`, unique: true
 * index on `first_name`
-* index on `first_name`
+* index on `last_name`
 * index on `job_title`
 
 ## **posts**
