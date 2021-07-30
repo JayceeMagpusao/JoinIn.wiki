@@ -55,7 +55,7 @@
 
 * index on `company_id`, `company_name`, unique true
 
-##**industries**
+## **industries**
 | column name   | data type | details                   |
 |---------------|-----------|---------------------------|
 | id            | integer   | not null, primary key     |
