@@ -41,3 +41,26 @@
 * `user_id` references users
 * `chirp_id` references chirps
 * index on `chirp_id`, `user_id`, unique true
+
+## **companies**
+| column name   | data type | details                  |
+|---------------|-----------|--------------------------|
+| id            | integer   | not null, primary key    |
+| company_name  | string    | not null, indexed, unique|
+| size          | integer   | not null                 |
+| industry_type | string    | not null                 |
+| location      | string    | not null                 |
+| created_at    | datetime  | not null                 |
+| updated_at    | datetime  | not null                 |
+
+* index on `company_id`, `company_name`, unique true
+
+##**industries**
+| column name   | data type | details                   |
+|---------------|-----------|---------------------------|
+| id            | integer   | not null, primary key     |
+| industry_type | string    | not null, indexed, unique |
+| created_at    | datetime  | not null                  |
+| updated_at    | datetime  | not null                  |
+
+* index on `industry_id`, `industry_type`, unique true
