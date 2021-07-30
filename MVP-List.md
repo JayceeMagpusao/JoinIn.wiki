@@ -14,8 +14,8 @@ JoinIn is AppAcademy's largest professional network. You can use JoinIn to find 
 * User is able connect with other users
 
 **4. Dashboard and Profile (2 days)**
-* Public profile of their own chirps
-* Private dashboard of other user's chirps
+* Public profile of their own posts
+* Private dashboard of other user's posts
 
 **5. Search (1 day)**
 * Search function to see other user's profile
