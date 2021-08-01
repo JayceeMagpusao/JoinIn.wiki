@@ -5,17 +5,15 @@
 | first_name   | string    | not null, indexed     |
 | last_name    | string    | not null, indexed     |
 | company_name | string    | not null, indexed     |
+| industry_type| string    | not null, indexed     |
 | start_date   | datetime  | not null              |
 | end_date     | datetime  | not null              |
 | job_title    | string    | not null, indexed     |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
 
-* index on `username`, unique: true
-* index on `session_token`, unique: true
-* index on `first_name`
-* index on `last_name`
-* index on `job_title`
+* index on `username`, `session_token`, unique: true
+* index on `first_name`, `last_name`, `job_title`, `company_name`, `industry_type`
 
 ## **posts**
 | column name | data type | details                   |
@@ -74,7 +72,7 @@
 | created_at     | datetime  | not null                       |
 | updated_at     | datetime  | not null                       |
 
-* index on `user_id`, `connected_user`
+* index on `user_id`, `connected_user` references users
 
 ## **comments**
 | column name       | data type | details                        |
@@ -88,3 +86,5 @@
 | updated_at        | datetime  | not null                       |
 
 * index on `post_id`, `comment_author_id`, `post_author_id`
+* `post_id`, `post_author_id` references posts
+* `comment_author_id` references users
