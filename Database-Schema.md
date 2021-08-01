@@ -64,3 +64,27 @@
 | updated_at    | datetime  | not null                  |
 
 * index on `industry_id`, `industry_type`, unique true
+
+## **connections**
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| id             | integer   | not null, primary_key          |
+| user_id        | integer   | not null, indexed, foreign_key |
+| connected_user | integer   | not null, indexed, foreign_key |
+| created_at     | datetime  | not null                       |
+| updated_at     | datetime  | not null                       |
+
+* index on `user_id`, `connected_user`
+
+## **comments**
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| id                | integer   | not null, primary_key          |
+| post_id           | integer   | not null, indexed, foreign_key |
+| comment_author_id | integer   | not null, indexed, foreign_key |
+| post_author_id    | integer   | not null, indexed, foreign_key |
+| body              | string    | not null                       |
+| created_at        | datetime  | not null                       |
+| updated_at        | datetime  | not null                       |
+
+* index on `post_id`, `comment_author_id`, `post_author_id`
