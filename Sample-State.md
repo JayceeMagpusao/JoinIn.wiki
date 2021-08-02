@@ -7,35 +7,35 @@ Sample State
     users: {
       1: {
         id: 4,
-        first_name: "Patrick",
-        last_name: "Mahomes",
-        company_name: "Kansas City Chiefs",
+        firstName: "Patrick",
+        lastName: "Mahomes",
+        companyName: "Kansas City Chiefs",
         industryType: "Entertainment",
-        state_date: "April 2017",
-        end_date: "present",
-        job_title: "Quarterback"
+        stateDate: "April 2017",
+        endDate: "present",
+        jobTitle: "Quarterback"
       },
       2: {
         id: 3,
-        first_name: "Andy",
-        last_name: "Reid",
-        company_name: "Kansas City Chiefs",
+        firstName: "Andy",
+        lastName: "Reid",
+        companyName: "Kansas City Chiefs",
         industryType: "Entertainment",
-        state_date: "January 2013",
-        end_date: "present",
-        job_title: "Head Coach"      
+        stateDate: "January 2013",
+        endDate: "present",
+        jobTitle: "Head Coach"      
       }
     },
     posts: {
       1: {
         id: 1,
         body: "Kansas City Chiefs have the best vertical threat in Tyreke Hill.",
-        author_id: 2
+        authorId: 2
       }
       2: {
         id: 4,
         body: "Tyrann Mathieu is the most versatile safety in the NFL.",
-        author_id: 1
+        authorId: 1
       }
         comments: {
           id: 1,
@@ -55,13 +55,13 @@ Sample State
     likes: {
       1: {
         id: 1,
-        user_id: 1,
-        post_id: 1
+        userId: 1,
+        postId: 1
       },
       2: {
         id: 2,
-        user_id: 2,
-        post_id: 2
+        userId: 2,
+        postId: 2
       }
     },
     companies: {
@@ -79,8 +79,8 @@ Sample State
       }
     },
     indsustries: {
-      1: {industry_type: "Entertainment"},
-      2: {industry_type: "Pharmacy"}
+      1: {industryType: "Entertainment"},
+      2: {industryType: "Pharmacy"}
     },
     connections: {
       1: {
