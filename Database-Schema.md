@@ -10,8 +10,8 @@
 | start_date      | datetime  | not null              |
 | end_date        | datetime  | not null              |
 | job_title       | string    | not null, indexed     |
-| password_digest | string    | not null, indexed     |
-| session_token   | string    | not null, indexed     |
+| password_digest | string    | not null              |
+| session_token   | string    | not null              |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
