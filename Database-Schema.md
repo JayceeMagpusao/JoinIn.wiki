@@ -4,6 +4,7 @@
 | id           | integer   | not null, primary key |
 | first_name   | string    | not null, indexed     |
 | last_name    | string    | not null, indexed     |
+| email        | string    | not null, indexed     |
 | company_name | string    | not null, indexed     |
 | industry_type| string    | not null, indexed     |
 | start_date   | datetime  | not null              |
@@ -12,7 +13,7 @@
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
 
-* index on `session_token`, unique: true
+* index on `session_token`, `email` unique: true
 * index on `first_name`, `last_name`, `job_title`, `company_name`, `industry_type`
 
 ## **posts**
